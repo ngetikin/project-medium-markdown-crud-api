@@ -55,11 +55,11 @@ Berikut adalah rencana kerja menyeluruh dari awal hingga akhir proyek Medium →
 
 ### Core API Development
 - [ ] v2.6.0 Router & middleware setup
-  - [ ] v2.6.0 Buat base router untuk /api/artikels
+  - [ ] v2.6.0 Buat base router untuk /api/articles
   - [ ] v2.6.0 Setup Zod middleware untuk validasi
   - [ ] v2.6.0 Implementasi error handling global
   - [ ] v2.6.0 Setup logging (Pino) middleware
-- [ ] v2.7.0 Create endpoint (`POST /api/artikels`)
+- [ ] v2.7.0 Create endpoint (`POST /api/articles`)
   - [ ] v2.7.0 Implementasi validasi URL (Zod)
   - [ ] v2.7.0 Implementasi cek cache Redis
   - [ ] v2.7.0 Fetch dari Medium jika cache miss
@@ -68,22 +68,22 @@ Berikut adalah rencana kerja menyeluruh dari awal hingga akhir proyek Medium →
   - [ ] v2.7.0 Simpan ke database
   - [ ] v2.7.0 Set cache Redis
   - [ ] v2.7.0 Return response format sesuai dokumentasi
-- [ ] v2.8.0 List endpoint (`GET /api/artikels`)
+- [ ] v2.8.0 List endpoint (`GET /api/articles`)
   - [ ] v2.8.0 Implementasi pagination (page, limit)
   - [ ] v2.8.0 Query dari database
   - [ ] v2.8.0 Response format sesuai dokumentasi
   - [ ] v2.8.0 Sorting opsional (tanggal, judul)
-- [ ] v2.9.0 Get by slug endpoint (`GET /api/artikels/:slug`)
+- [ ] v2.9.0 Get by slug endpoint (`GET /api/articles/:slug`)
   - [ ] v2.9.0 Query dari DB atau cache
   - [ ] v2.9.0 Response format sesuai dokumentasi
   - [ ] v2.9.0 Error handling jika tidak ditemukan
-- [ ] v2.10.0 Update endpoint (`PUT /api/artikels/:slug`)
+- [ ] v2.10.0 Update endpoint (`PUT /api/articles/:slug`)
   - [ ] v2.10.0 Validasi input (Zod)
   - [ ] v2.10.0 Update data di database
   - [ ] v2.10.0 Update cache Redis
   - [ ] v2.10.0 Response format sesuai dokumentasi
   - [ ] v2.10.0 Update slug jika title berubah
-- [ ] v2.11.0 Delete endpoint (`DELETE /api/artikels/:slug`)
+- [ ] v2.11.0 Delete endpoint (`DELETE /api/articles/:slug`)
   - [ ] v2.11.0 Validasi slug ada
   - [ ] v2.11.0 Hapus dari database
   - [ ] v2.11.0 Hapus dari cache Redis
