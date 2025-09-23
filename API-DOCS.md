@@ -10,7 +10,7 @@ Base URL:
 
 ## 🔹 1. Create Artikel dari Medium
 
-**POST** `/artikels`
+**POST** `/articles`
 
 Import artikel dari Medium URL → otomatis disimpan ke DB + Redis cache.
 
@@ -43,7 +43,7 @@ Import artikel dari Medium URL → otomatis disimpan ke DB + Redis cache.
 
 ## 🔹 2. Get All Artikels
 
-**GET** `/artikels`
+**GET** `/articles`
 
 List semua artikel dengan pagination.
 
@@ -55,7 +55,7 @@ List semua artikel dengan pagination.
 ### Example Request
 
 ```
-GET /api/artikels?page=1&limit=5
+GET /api/articles?page=1&limit=5
 ```
 
 ### Response 200
@@ -90,14 +90,14 @@ GET /api/artikels?page=1&limit=5
 
 ## 🔹 3. Get Artikel by Slug
 
-**GET** `/artikels/:slug`
+**GET** `/articles/:slug`
 
 Ambil detail artikel berdasarkan slug.
 
 ### Example Request
 
 ```
-GET /api/artikels/my-article-title
+GET /api/articles/my-article-title
 ```
 
 ### Response 200
@@ -129,7 +129,7 @@ GET /api/artikels/my-article-title
 
 ## 🔹 4. Update Artikel
 
-**PUT** `/artikels/:slug`
+**PUT** `/articles/:slug`
 
 Update artikel tertentu. Bisa ubah title, author, content manual.
 
@@ -160,7 +160,7 @@ Update artikel tertentu. Bisa ubah title, author, content manual.
 
 ## 🔹 5. Delete Artikel
 
-**DELETE** `/artikels/:slug`
+**DELETE** `/articles/:slug`
 
 Hapus artikel dari DB & cache.
 
