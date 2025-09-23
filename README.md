@@ -2,8 +2,6 @@
 
 Convert artikel Medium jadi **Markdown + HTML** otomatis, simpan ke **Postgres**, cache pake **Redis**, dan expose lewat **CRUD API** pakai **Hono + Bun**.
 
-
-
 ## 📐 System Design
 
 ```mermaid
@@ -14,8 +12,6 @@ flowchart TD
   D --> E[Converter: Turndown+Marked]
   E --> F[Postgres DB]
 ````
-
-
 
 ## ⚡ Tech Stack
 
