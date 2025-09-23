@@ -1,5 +1,7 @@
 # 🔧 System Design — Medium → Markdown → CRUD API
 
+← [Previous: Super TODO](./TODO.md)
+
 ## 🚦 Flow Utama
 
 ```
@@ -104,3 +106,5 @@ Client -> API (Hono + Bun) -> Redis (cache)
 * **Pino** → structured logging (production)
 * **pino-pretty** → readable logging (dev mode)
 * **ESLint + Prettier** → konsistensi style & rapihin kode
+
+[Next: Business Requirements Document →](./BRD.md)

@@ -1,5 +1,7 @@
 # 📚 API Documentation — Medium → Markdown CRUD API
 
+← [Previous: Business Requirements Document](./BRD.md)
+
 Base URL:
 
 ```
@@ -196,4 +198,6 @@ Untuk cek apakah API berjalan.
   "uptime": 12345
 }
 ```
+
+[Next: Super TODO →](./TODO.md)
 

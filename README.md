@@ -2,16 +2,61 @@
 
 Convert artikel Medium jadi **Markdown + HTML** otomatis, simpan ke **Postgres**, cache pake **Redis**, dan expose lewat **CRUD API** pakai **Hono + Bun**.
 
-## 📐 System Design
+## 📋 Daftar Isi
 
-```mermaid
-flowchart TD
-  A[Client] --> B[API Hono+Bun]
-  B --> C[Redis Cache]
-  B --> D[Medium Fetch HTML]
-  D --> E[Converter: Turndown+Marked]
-  E --> F[Postgres DB]
-````
+- [📖 Overview](#overview)
+- [📁 Struktur Folder](#struktur-folder)
+- [📚 Dokumentasi](#dokumentasi)
+- [⚡ Tech Stack](#tech-stack)
+- [📊 Database Schema](#database-schema)
+- [🚀 API Endpoints](#api-endpoints)
+- [⚙️ Getting Started](#getting-started)
+- [📜 License](#license)
+
+## 📖 Overview
+
+Proyek ini adalah API service yang memungkinkan Anda mengambil artikel dari Medium melalui URL, mengonversinya ke Markdown dan HTML, menyimpannya ke database Postgres, dan menyediakan CRUD API untuk mengelolanya. API ini dirancang menggunakan framework Hono dan runtime Bun untuk performa tinggi serta dukungan TypeScript native.
+
+Fitur utama:
+- Fetch artikel dari Medium berdasarkan URL
+- Konversi otomatis ke format Markdown dan HTML
+- CRUD (Create, Read, Update, Delete) untuk artikel
+- Caching otomatis menggunakan Redis
+- Slug SEO-friendly otomatis
+- Pagination untuk list artikel
+
+## 📁 Struktur Folder
+
+```
+project-medium-markdown-crud-api/
+├── .env.example          # Template konfigurasi environment
+├── .gitignore            # Aturan ignore untuk Git
+├── bun.lock             # Lockfile dependensi Bun
+├── package.json         # Konfigurasi proyek Node.js
+├── README.md            # Dokumentasi utama proyek (file ini)
+├── tsconfig.json        # Konfigurasi TypeScript
+├── .git/                # Direktori Git
+├── .vercel/             # Konfigurasi Vercel (jika deploy)
+├── docs/                # Dokumentasi proyek
+│   ├── API-DOCS.md      # Dokumentasi endpoint API
+│   ├── BRD.md           # Business Requirements Document
+│   └── SYSTEM-DESIGN.md # Desain sistem arsitektur
+├── node_modules/        # Dependensi proyek (di-ignore)
+└── src/                 # Source code utama
+    └── index.ts         # Entry point aplikasi
+```
+
+## 📚 Dokumentasi
+
+Silakan lihat dokumentasi lengkap berikut untuk informasi lebih lanjut:
+
+- [API Documentation](./docs/API-DOCS.md) - Spesifikasi endpoint dan contoh penggunaan
+- [Business Requirements Document (BRD)](./docs/BRD.md) - Kebutuhan bisnis dan fungsionalitas
+- [System Design](./docs/SYSTEM-DESIGN.md) - Desain arsitektur dan komponen sistem
+
+**Navigasi Dokumentasi:**
+- ← [Previous: System Design](./docs/SYSTEM-DESIGN.md)
+- [Next: API Documentation →](./docs/API-DOCS.md)
 
 ## ⚡ Tech Stack
 
@@ -44,8 +89,6 @@ flowchart TD
 * [pino-pretty](https://github.com/pinojs/pino-pretty) → dev-friendly logs
 * ESLint + Prettier → code style konsisten
 
-
-
 ## 🗄 Database Schema
 
 ```ts
@@ -65,8 +108,6 @@ export const artikels = pgTable("artikels", {
 });
 ```
 
-
-
 ## 🚀 API Endpoints
 
 ### Create Artikel
@@ -82,8 +123,6 @@ Content-Type: application/json
 
 ✅ Cek cache → Fetch Medium → Convert → Save DB → Return artikel
 
-
-
 ### List Artikel
 
 ```http
@@ -92,8 +131,6 @@ GET /api/artikels
 
 ✅ Ambil list artikel (support pagination)
 
-
-
 ### Get Artikel by Slug
 
 ```http
@@ -101,8 +138,6 @@ GET /api/artikels/:slug
 ```
 
 ✅ Ambil artikel by slug
-
-
 
 ### Update Artikel
 
@@ -116,8 +151,6 @@ Content-Type: application/json
   "content_html": "<h1>Update...</h1>"
 }
 ```
-
-
 
 ### Delete Artikel
 
@@ -159,7 +192,6 @@ bunx drizzle-kit push
 bun run dev
 # open http://localhost:3000
 ```
-
 
 ## 📜 License
 MIT © 2025

@@ -1,6 +1,8 @@
 # 📑 Business Requirements Document (BRD)
 **Project**: Medium → Markdown CRUD API
 
+← [Previous: System Design](./SYSTEM-DESIGN.md)
+
 ## 1. 🎯 Purpose
 
 Membangun sebuah API service yang dapat:
@@ -124,4 +126,6 @@ erDiagram
 * Artikel tersimpan di DB + tersedia dalam **Markdown** & **HTML**.
 * Cache aktif → repeated fetch tidak hit Medium.
 * Dokumentasi API tersedia (JSON OpenAPI).
+
+[Next: API Documentation →](./API-DOCS.md)
 
