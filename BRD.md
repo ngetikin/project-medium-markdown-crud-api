@@ -100,6 +100,21 @@ Membangun sebuah API service yang dapat:
 * createdAt (timestamp)
 * updatedAt (timestamp)
 
+```mermaid
+erDiagram
+    artikels {
+        int id PK "serial"
+        varchar title "required"
+        varchar slug "unique"
+        varchar author "optional"
+        timestamp date "optional"
+        text sourceUrl "required"
+        text contentMd "required"
+        text contentHtml "required"
+        timestamp createdAt
+        timestamp updatedAt
+    }
+```
 
 
 ## 8. 🚦 Success Criteria
