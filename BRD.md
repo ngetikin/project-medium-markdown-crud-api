@@ -62,11 +62,9 @@ Membangun sebuah API service yang dapat:
 | `DELETE` | `/api/articles/:slug` | Hapus artikel dari DB                             |
 ```
 ### Detail Flow `POST /api/articles`
-
 1. Input: `{ url: string }`.
 2. Validasi URL dengan **Zod**.
 3. Cek di **Redis cache**:
-
    * Kalau ada → ambil dari cache.
    * Kalau tidak ada → fetch Medium HTML → convert → Markdown & HTML.
 4. Generate slug (pakai `slugify`).
