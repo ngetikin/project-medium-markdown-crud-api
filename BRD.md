@@ -14,7 +14,7 @@ Membangun sebuah API service yang dapat:
 ## 2. 📌 Objectives
 
 * Memberikan cara otomatis import artikel dari Medium → disimpan di DB internal.
-* Menyediakan API standar REST (`/api/artikels`) untuk integrasi dengan frontend/website.
+* Menyediakan API standar REST (`/api/articles`) untuk integrasi dengan frontend/website.
 * Meningkatkan SEO website dengan konten terstruktur.
 * Memanfaatkan caching agar tidak berulang kali scrape Medium.
 
@@ -55,13 +55,13 @@ Membangun sebuah API service yang dapat:
 ### API Endpoints
 ```
 | Method   | Endpoint              | Deskripsi                                         |
-| `POST`   | `/api/artikels`       | Tambah artikel baru dari Medium URL               |
-| `GET`    | `/api/artikels`       | List semua artikel (pagination + filter opsional) |
-| `GET`    | `/api/artikels/:slug` | Ambil detail artikel by slug                      |
-| `PUT`    | `/api/artikels/:slug` | Update artikel (title, content, dsb)              |
-| `DELETE` | `/api/artikels/:slug` | Hapus artikel dari DB                             |
+| `POST`   | `/api/articles`       | Tambah artikel baru dari Medium URL               |
+| `GET`    | `/api/articles`       | List semua artikel (pagination + filter opsional) |
+| `GET`    | `/api/articles/:slug` | Ambil detail artikel by slug                      |
+| `PUT`    | `/api/articles/:slug` | Update artikel (title, content, dsb)              |
+| `DELETE` | `/api/articles/:slug` | Hapus artikel dari DB                             |
 ```
-### Detail Flow `POST /api/artikels`
+### Detail Flow `POST /api/articles`
 
 1. Input: `{ url: string }`.
 2. Validasi URL dengan **Zod**.
