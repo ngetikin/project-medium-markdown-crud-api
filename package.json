@@ -2,14 +2,27 @@
   "name": "hono",
   "type": "module",
   "dependencies": {
+    "eslint": "^9.36.0",
     "hono": "^4.9.8"
   },
   "scripts": {
-    "dev": "bun run --hot src/index.ts"
+    "dev": "bun run --hot src/index.ts",
+    "prepare": "husky"
   },
   "devDependencies": {
+    "@eslint/js": "^9.36.0",
     "@types/node": "^20.11.17",
+    "@typescript-eslint/eslint-plugin": "^8.44.1",
+    "@typescript-eslint/parser": "^8.44.1",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.4",
+    "globals": "^16.4.0",
+    "husky": "^9.1.7",
+    "jiti": "^2.6.0",
+    "lint-staged": "^16.2.1",
+    "prettier": "^3.6.2",
     "tsx": "^4.7.1",
-    "typescript": "^5.8.3"
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.44.1"
   }
 }
