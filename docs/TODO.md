@@ -11,23 +11,24 @@ Berikut adalah rencana kerja menyeluruh dari awal hingga akhir proyek Medium →
   - [x] v1.0.0 Konfigurasi TypeScript
   - [x] v1.0.0 Setup Hono framework
   - [x] v1.0.0 Tambahkan dependensi utama (Bun, Hono, TypeScript, tsx)
-- [ ] v1.1.0 Konfigurasi environment
-  - [ ] v1.1.0 Buat template .env.example
-  - [ ] v1.1.0 Setup dotenv untuk manajemen environment variable
-  - [ ] v1.1.0 Konfigurasi variabel DATABASE_URL dan REDIS_URL
-- [ ] v1.2.0 Setup development tools
-  - [ ] v1.2.0 Tambahkan ESLint untuk linting
-  - [ ] v1.2.0 Konfigurasi Prettier untuk formatting
-  - [ ] v1.2.0 Setup lint-staged untuk pre-commit hooks
-  - [ ] v1.2.0 Tambahkan editorconfig untuk konsistensi editor
+- [x] v1.1.0 Konfigurasi environment
+  - [x] v1.1.0 Buat template .env.example
+  - [x] v1.1.0 Setup dotenv untuk manajemen environment variable
+  - [x] v1.1.0 Konfigurasi variabel DATABASE_URL dan REDIS_URL
+- [x] v1.2.0 Setup development tools
+  - [x] v1.2.0 Tambahkan ESLint untuk linting
+  - [x] v1.2.0 Konfigurasi Prettier untuk formatting
+  - [x] v1.2.0 Setup lint-staged untuk pre-commit hooks
+  - [x] v1.2.0 Tambahkan editorconfig untuk konsistensi editor
 - [ ] v1.3.0 Setup testing framework
-  - [ ] v1.3.0 Tambahkan Vitest untuk unit testing
-  - [ ] v1.3.0 Konfigurasi testing utils
-  - [ ] v1.3.0 Buat template test file
+  - [x] v1.3.0 Tambahkan Vitest untuk unit testing
+  - [x] v1.3.0 Konfigurasi testing utils
+  - [x] v1.3.0 Buat template test file
 
 ## 🔹 Development (Pengembangan) - v2.0.0
 
-### Database & Schema
+### Database & Schemas
+
 - [ ] v2.1.0 Setup database Postgres
   - [ ] v2.1.0 Buat database schema
   - [ ] v2.1.0 Konfigurasi Drizzle ORM
@@ -39,6 +40,7 @@ Berikut adalah rencana kerja menyeluruh dari awal hingga akhir proyek Medium →
   - [ ] v2.2.0 Buat type definitions untuk TypeScript
 
 ### External Services Integration
+
 - [ ] v2.3.0 Setup Redis caching
   - [ ] v2.3.0 Konfigurasi koneksi Redis
   - [ ] v2.3.0 Implementasi caching mechanism
@@ -54,6 +56,7 @@ Berikut adalah rencana kerja menyeluruh dari awal hingga akhir proyek Medium →
   - [ ] v2.5.0 Optimasi output konversi
 
 ### Core API Development
+
 - [ ] v2.6.0 Router & middleware setup
   - [ ] v2.6.0 Buat base router untuk /api/articles
   - [ ] v2.6.0 Setup Zod middleware untuk validasi
@@ -95,6 +98,7 @@ Berikut adalah rencana kerja menyeluruh dari awal hingga akhir proyek Medium →
   - [ ] v2.12.0 Response format sesuai dokumentasi
 
 ### Security & Validation
+
 - [ ] v2.13.0 Validasi input
   - [ ] v2.13.0 Validasi URL Medium (Zod)
   - [ ] v2.13.0 Validasi konten artikel
@@ -107,6 +111,7 @@ Berikut adalah rencana kerja menyeluruh dari awal hingga akhir proyek Medium →
   - [ ] v2.15.0 Sanitize Markdown input
 
 ### Performance & Optimization
+
 - [ ] v2.16.0 Optimasi database
   - [ ] v2.16.0 Tambahkan indexing pada kolom sering diquery
   - [ ] v2.16.0 Optimasi query

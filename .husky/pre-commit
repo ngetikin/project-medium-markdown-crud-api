@@ -1,0 +1,5 @@
+#!/bin/sh
+
+# bun test
+# bun test --pass-with-no-tests
+bunx lint-staged
