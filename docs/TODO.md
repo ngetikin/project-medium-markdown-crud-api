@@ -15,19 +15,19 @@ Berikut adalah rencana kerja menyeluruh dari awal hingga akhir proyek Medium →
   - [x] v1.1.0 Buat template .env.example
   - [x] v1.1.0 Setup dotenv untuk manajemen environment variable
   - [x] v1.1.0 Konfigurasi variabel DATABASE_URL dan REDIS_URL
-- [ ] v1.2.0 Setup development tools
+- [x] v1.2.0 Setup development tools
   - [x] v1.2.0 Tambahkan ESLint untuk linting
   - [x] v1.2.0 Konfigurasi Prettier untuk formatting
   - [x] v1.2.0 Setup lint-staged untuk pre-commit hooks
-  - [ ] v1.2.0 Tambahkan editorconfig untuk konsistensi editor
+  - [x] v1.2.0 Tambahkan editorconfig untuk konsistensi editor
 - [ ] v1.3.0 Setup testing framework
-  - [ ] v1.3.0 Tambahkan Vitest untuk unit testing
-  - [ ] v1.3.0 Konfigurasi testing utils
-  - [ ] v1.3.0 Buat template test file
+  - [x] v1.3.0 Tambahkan Vitest untuk unit testing
+  - [x] v1.3.0 Konfigurasi testing utils
+  - [x] v1.3.0 Buat template test file
 
 ## 🔹 Development (Pengembangan) - v2.0.0
 
-### Database & Schema
+### Database & Schemas
 
 - [ ] v2.1.0 Setup database Postgres
   - [ ] v2.1.0 Buat database schema
