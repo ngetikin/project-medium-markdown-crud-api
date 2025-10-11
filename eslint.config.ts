@@ -7,8 +7,14 @@ export default defineConfig([
   {
     files: ["**/*.{js,mjs,cjs,ts,mts,cts}"],
     plugins: { js },
-    extends: ["js/recommended"],
-    languageOptions: { globals: globals.browser },
+    // parser: tseslint.parser,s
+    extends: ["js/recommended", "prettier"],
+    languageOptions: {
+      globals: {
+        ...globals.node,
+        ...globals.browser,
+      },
+    },
   },
   tseslint.configs.recommended,
 ]);

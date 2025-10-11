@@ -14,3 +14,14 @@ trim_trailing_whitespace = false
 
 [Makefile]
 indent_style = tab
+
+
+[*.{json,yml,yaml}]
+indent_size = 2
+
+[*.{ts,js,cjs,mjs}]
+indent_size = 2
+
+[*.md]
+trim_trailing_whitespace = false
+max_line_length = off
